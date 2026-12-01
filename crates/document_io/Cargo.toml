@@ -83,7 +83,7 @@ zip = { version = "9", optional = true, default-features = false, features = ["d
 # `cargo update -p <crate> --precise X.Y.Z` followed by fixture re-review, never an incidental
 # drift from a bare `cargo update`.
 typst = { version = "=0.15.0", optional = true }
-typst-layout = { version = "=0.15.0", optional = true }
+typst-layout = { version = "=0.15.1", optional = true }
 typst-pdf = { version = "=0.15.0", optional = true }
 typst-as-lib = { version = "=0.16.0", optional = true, default-features = false }
 
